@@ -18,3 +18,5 @@ Java backend engineer based in London, working in financial services. I've also 
 Studying for AWS Cloud Practitioner.
 
 [LinkedIn](https://www.linkedin.com/in/alexedgecombe/) · [Email](mailto:alexander.edgecombe01@gmail.com)
+
+<!-- The owls are not what they seem. -->
