@@ -5,7 +5,7 @@ Java backend engineer based in London, working in financial services. I've also 
 **Stack**
 
 - **Languages:** Java, SQL
-- **Backend:** Spring Boot, REST APIs, Maven
+- **Backend:** Spring Boot, REST APIs
 - **Data:** PostgreSQL, Redis
 - **Cloud and infra:** AWS, Terraform, Docker
 - **CI/CD and monitoring:** TeamCity, Git, Prometheus, Grafana
