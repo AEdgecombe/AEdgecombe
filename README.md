@@ -1,6 +1,6 @@
 ### Hi, I'm Alex
 
-Java backend engineer based in London, working in financial services. I've also worked in audit, so I've seen how banks work from the finance side as well as the code side.
+Systems engineer (mainly Java) based in London, working in financial services. I've also worked in audit, so I've seen how banks work from the finance side as well as the code side.
 
 **Stack**
 
