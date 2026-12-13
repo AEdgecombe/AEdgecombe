@@ -1,8 +1,20 @@
-### Hi, I'm Alex
+<h1 align="center">Alexander Edgecombe</h1>
+<p align="center">Systems Engineer · Financial Services · London</p>
 
-Systems engineer (mainly Java) based in London, working in financial services. I've also worked in audit, so I've seen how banks work from the finance side as well as the technical side.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,aws,terraform,docker,git,prometheus,grafana&theme=dark" />
+</p>
 
-**Stack**
+<p align="center">
+  <a href="https://www.linkedin.com/in/alexedgecombe/">LinkedIn</a> ·
+  <a href="mailto:alexander.edgecombe01@gmail.com">Email</a>
+</p>
+
+---
+
+I build systems for financial services, mainly in Java. 
+
+### Stack
 
 - **Languages:** Java, SQL
 - **Backend:** Spring Boot, REST APIs
@@ -10,13 +22,13 @@ Systems engineer (mainly Java) based in London, working in financial services. I
 - **Cloud and infra:** AWS, Terraform, Docker
 - **CI/CD and monitoring:** TeamCity, Git, Prometheus, Grafana
 
-**Here you'll find**
+### Here you'll find
 
-- [Leetcode-Submissions](https://github.com/AEdgecombe/Leetcode-Submissions): 160+ NeetCode problems in Java and SQL, pushed here as I solve them.
+- [Leetcode-Submissions](https://github.com/AEdgecombe/Leetcode-Submissions): 160+ NeetCode problems in Java and SQL.
 - Hackathon projects, including an AI assistant for spotting faults in ship sensor data and a poker bot.
 
-Studying for AWS Cloud Practitioner.
+### Currently
 
-[LinkedIn](https://www.linkedin.com/in/alexedgecombe/) · [Email](mailto:alexander.edgecombe01@gmail.com)
+Studying for AWS Cloud Practitioner.
 
 <!-- The owls are not what they seem. -->
