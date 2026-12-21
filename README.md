@@ -27,8 +27,4 @@ I build systems for financial services, mainly in Java.
 - [Leetcode-Submissions](https://github.com/AEdgecombe/Leetcode-Submissions): 160+ NeetCode problems in Java and SQL.
 - Hackathon projects, including an AI assistant for spotting faults in ship sensor data and a poker bot.
 
-### Currently
-
-Studying for AWS Cloud Practitioner.
-
 <!-- The owls are not what they seem. -->
